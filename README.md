@@ -2,11 +2,11 @@
 
 Foliole 是一款 Chrome / Edge 阅读扩展。在网页上选中词句即可翻译，收藏单词时会一起保存原句；阅读长文时，可以切换整页双语。
 
-[下载安装包](https://github.com/wwyw4842-dot/foliole/releases/latest) · [官网](https://foliole.vercel.app/)
+[官网](https://foliole.suoniu-tech.cn/) · [国内直接下载](https://foliole.suoniu-tech.cn/download) · [备用官网](https://folio.suoniu-tech.cn/foliole/) · [GitHub Releases](https://github.com/wwyw4842-dot/foliole/releases/latest)
 
 ## 安装
 
-1. 在 [GitHub Releases](https://github.com/wwyw4842-dot/foliole/releases/latest) 的 **Assets** 中下载 `foliole-2.0.0.zip`，解压到准备长期保存的目录。
+1. 从[国内下载地址](https://foliole.suoniu-tech.cn/download)或 [GitHub Releases](https://github.com/wwyw4842-dot/foliole/releases/latest) 的 **Assets** 中下载 `foliole-2.0.0.zip`，解压到准备长期保存的目录。
 2. 在 Chrome 打开 `chrome://extensions/`，或在 Edge 打开 `edge://extensions/`，开启「开发者模式」。
 3. 点击「加载已解压的扩展程序」，选择含有 `manifest.json` 的文件夹。
 4. 打开普通网页，选中一个词，再点击「译」。用 `Alt+Shift+T` 切换整页双语。
