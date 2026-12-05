@@ -1,0 +1,43 @@
+.foliole-fallback {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.foliole-fallback ol {
+  counter-reset: fallback;
+  margin: 0.65rem 0;
+  padding: 0;
+}
+.foliole-fallback li {
+  counter-increment: fallback;
+  display: grid;
+  grid-template-columns: 1.5em minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 0.4rem;
+  border-bottom: 1px solid var(--foliole-line);
+}
+.foliole-fallback li::before {
+  content: counter(fallback);
+  color: var(--foliole-muted);
+  font-variant-numeric: tabular-nums;
+}
+.foliole-fallback-actions {
+  display: flex;
+  align-items: center;
+}
+.foliole-fallback-actions button {
+  min-width: 40px;
+  min-height: 44px;
+  color: var(--foliole-ink-soft);
+  border-radius: 4px;
+}
+.foliole-fallback-actions button:hover:enabled {
+  color: var(--foliole-coral-dark);
+}
+.foliole-fallback-actions button:disabled {
+  opacity: 0.38;
+}
+.foliole-fallback-actions button:focus-visible {
+  outline: 2px solid var(--foliole-coral);
+}
